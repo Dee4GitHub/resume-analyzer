@@ -1,0 +1,17 @@
+Solutions Architect, Applied AI - Sydney
+
+We are seeking a Solutions Architect to help enterprises adopt our AI platform.
+
+Requirements:
+- 7+ years in technical customer-facing roles
+- Enterprise customer experience
+- Strong cloud architecture and system integration experience
+- Python proficiency
+- LLM frameworks familiarity or ML background
+- Bachelor's degree
+
+Responsibilities:
+- Translate customer requirements into technical solutions
+- Serve as technical advisor for AI adoption
+- Create technical content for engineering teams and executives
+- Guide architecture decisions for enterprise integration

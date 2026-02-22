@@ -1,0 +1,18 @@
+John Smith
+Sydney, Australia | john.smith@email.com
+
+Senior Software Engineer - 10 years experience
+
+Experience:
+- Built RESTful APIs using Python and FastAPI
+- Designed microservices on AWS (Lambda, SQS, DynamoDB)
+- Implemented OAuth2 authentication flows
+- Led migration from monolith to microservices
+- Mentored team of 4 engineers
+- Developed HIPAA-compliant data pipelines
+- Built React frontends for dashboards
+- Managed PostgreSQL databases
+
+Skills: Python, TypeScript, JavaScript, SQL, React, FastAPI, AWS, Docker, PostgreSQL
+
+Education: Bachelor of Computer Science - University of Sydney
