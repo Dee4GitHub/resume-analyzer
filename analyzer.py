@@ -74,7 +74,7 @@ def main():
         Path(args.output).write_text(report, encoding='utf-8')
         print(f"Report saved to {args.output}")
     else:
-        print(report)
+        sys.stdout.buffer.write(report.encode('utf-8'))
 
 if __name__ == "__main__":
     main()
